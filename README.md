@@ -10,6 +10,7 @@
 - 📧 Reach me at [mairopedroisaac@gmail.com](mailto:mairopedroisaac@gmail.com)
 - 🚀 Built [NephroSasa Rwanda](https://github.com/MairoPedroIsaac/nephrosasa-rwanda) - AI-powered early kidney disease detection platform
 - 🧾 Built [SwiftBill](https://github.com/MairoPedroIsaac/swiftbill) - Invoicing platform (web + mobile) with auth, saved clients/items, and PDF generation
+- [React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 - 📈 Building [Influence Trading House](https://github.com/MairoPedroIsaac/influence-trading-house) - Trading journal that syncs trades from MetaTrader 5 automatically, with per-strategy stats. Django, React, Docker, AWS (Terraform)
 - ☁️ Learning: AWS Solutions Architect, Terraform, Kubernetes, CI/CD (GitHub Actions)
 - 🤝 Open to collaborating on Django, Next.js, Fintech, and Healthcare projects 
